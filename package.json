@@ -37,7 +37,7 @@
     }
   },
   "bin": {
-    "toolveil": "./dist/cli.js"
+    "toolveil": "dist/cli.js"
   },
   "files": [
     "dist",
