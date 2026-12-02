@@ -14,6 +14,8 @@
 
 **toolveil** is a deterministic, zero-dependency, sub-millisecond local firewall for LLM applications and MCP agents — available in **TypeScript (npm)** and **Python (PyPI-ready)**.
 
+> **Try it live in your browser (zero data leaves your machine):** [musbabaff.github.io/toolveil](https://musbabaff.github.io/toolveil/)
+
 Protect your prompts, tool calls, and model outputs from PII leaks, hardcoded credentials, prompt injection, SSRF, path traversal, shell injection, and destructive SQL **without calling another LLM or sending sensitive data to a third-party SaaS**.
 
 ---

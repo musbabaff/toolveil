@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musbabaff.github.io/toolveil/sitemap.xml
