@@ -1,0 +1,17 @@
+name: Rule Request
+description: Request or contribute a new regional PII validator or SaaS secret detector.
+labels: ["rule-request", "good first issue", "help wanted"]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: PII or Secret Rule Name
+      placeholder: "e.g. Brazilian CPF / Polish PESEL / Groq API Key"
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: Format & checksum specification
+    validations:
+      required: true

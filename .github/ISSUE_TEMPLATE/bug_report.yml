@@ -1,0 +1,10 @@
+name: Bug Report
+description: Report a false positive, false negative, or vault/guard bug.
+labels: ["bug", "status: needs-triage"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug (never paste real secrets or real PII)
+    validations:
+      required: true

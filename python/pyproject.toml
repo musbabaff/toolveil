@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolveil"
+version = "0.1.0"
+description = "Zero-dependency local AI prompt, output & tool-call firewall (PII/secret redaction, reversible vault, prompt-injection & SSRF/SQL/shell guards)."
+readme = "../README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "musbabaff" }]
+keywords = ["ai-security", "llm", "pii", "redaction", "guardrails", "prompt-injection", "mcp"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/musbabaff/toolveil"
+Repository = "https://github.com/musbabaff/toolveil"
+Issues = "https://github.com/musbabaff/toolveil/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["toolveil*"]
